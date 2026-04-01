@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9 - API Pokémon</title>
+    <script src="./9_api-pokemon.js" defer></script>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        img.random-image {
+            width: 300px;
+            height: 300px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        h1 {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        #name-the-pokemon {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            text-align: center;
+        }   
+        .reload{
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 1rem;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .reload:hover{
+            background-color: #45a049;
+        }
+
+    </style>
+    <script src="./9_api-pokemon.js" defer></script>
+</head>
+<body>
+    <img class="random-image">
+    <div>
+        <h1 id="name-the-pokemon">¿Cuál es este Pokémon?</h1>
+        <button class="reload">Otro Pokémon</button>
+        <h1>Random Pokemon!</h1>
+        <p>Conoce los pokemones de la región de Kanto aleatorios, pincha en el boton o recarga la pagina</p>
+        <img class="imagen de pokemon" alt="Random Pokemon" style="width: 300px; height: 300px;">
+        <p>Conoce los pokemones de la región de Kanto aleatorios, pincha en el boton o recarga la pagina</p>
+        <img class="imagen de pokemon" 
+        alt="Random Pokemon" style="width: 300px; height: 300px;">
+        <button class="reload">Al hacer click="cargarNuevoPokemon()"()>
+            ¡Otro Pokémon!</button>
+    </div>
+</body>
+</html>
+<!--9.1 Crea un archivo index.html y enlaza un archivo index.js
+9.2 En el index.html crea una imagen con una clase random-image
